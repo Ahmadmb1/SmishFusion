@@ -1,0 +1,23 @@
+{
+  "train": {
+    "input_sha256": "493f5380e80f58c3aaf26c642971886e7efc9bfa0dd3446cc277004da6e8352e",
+    "candidate_sha256": "02ae27470dcb24ba0cd436cc1a9398158c704fcab5144ed8c9db68494626d764",
+    "all_rows_accounted_for": true,
+    "original_text_preserved": true,
+    "original_group_preserved": true,
+    "held_out_labels_preserved": true
+  },
+  "test": {
+    "input_sha256": "baa878791ddfc3ca53c5144c3bfcac80722b10bea0c74836d48f81ac386142e8",
+    "candidate_sha256": "c341f11f5b65eb66b1ec6e59adde81e8a8a742fe4de75400698aef2a189f0993",
+    "all_rows_accounted_for": true,
+    "original_text_preserved": true,
+    "original_group_preserved": true,
+    "held_out_labels_preserved": true
+  },
+  "cross_split": {
+    "id_overlap": 0,
+    "group_overlap": 0,
+    "normalized_text_overlap": 0
+  }
+}

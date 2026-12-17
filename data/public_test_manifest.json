@@ -1,0 +1,32 @@
+{
+  "dataset": "SmishFusion public test subset: real collected SMS",
+  "sha256": "216f430de5f5f3f9414b30fbffe39c638240cf527450b71bd2e66536d83a12dd",
+  "rows": 48,
+  "class_counts": {
+    "non_fraud": 24,
+    "fraud": 24
+  },
+  "language_counts": {
+    "en": 48
+  },
+  "source": {
+    "title": "SMS PHISHING DATASET FOR MACHINE LEARNING AND PATTERN RECOGNITION",
+    "authors": [
+      "Sandhya Mishra",
+      "Devpriya Soni"
+    ],
+    "version": 1,
+    "year": 2022,
+    "doi": "10.17632/f45bkkt8pr.1",
+    "url": "https://data.mendeley.com/datasets/f45bkkt8pr/1",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_csv_sha256": "649844f1c62a6b27e145eaf17a65f7010c56c390e11a794ea8329993a05ba71e",
+    "source_record": "One-based data record number, excluding header"
+  },
+  "selection": "Source-labeled ham/smishing only; generic spam excluded; manual screening for phishing intent and ordinary messages; exact normalized overlap with private training and historical test excluded. Related campaigns can still overlap. Record IDs frozen before model evaluation.",
+  "frozen_before_model_evaluation": true,
+  "usage": "Supplementary offline regression evaluation; not training; English-only and selected, not a representative benchmark or a guaranteed independent campaign holdout.",
+  "changes": "Subset selection, added provenance and metadata, and binary label mapping only. Message text is unmodified from source CSV.",
+  "safety": "Contains untrusted text and potentially live contact details or links; never open, call, or submit them to external reputation providers without authorization. License does not waive privacy rights."
+}

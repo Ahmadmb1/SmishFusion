@@ -1,0 +1,19 @@
+{
+  "tests_passed": 56,
+  "tests_total": 56,
+  "failed": 0,
+  "offline": true,
+  "python": "3.12.16",
+  "model_sha256": "f7935be853146973dba59d4fcf08399dbfdf822d85ee597a05a8d9ece6d039df",
+  "integration_tests": 44,
+  "model_independent_tests": 12,
+  "without_model": {
+    "passed": 12,
+    "skipped": 44,
+    "failed": 0
+  },
+  "retraining_smoke_test": "passed",
+  "ci_workflow_configured": true,
+  "remote_ci_run": false,
+  "live_reputation_services_tested": false
+}

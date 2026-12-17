@@ -1,0 +1,6 @@
+{
+  "rows": 4234,
+  "identical_predictions": 4234,
+  "maximum_absolute_score_difference": 0.00018317015893887234,
+  "deployed_model_sha256": "f7935be853146973dba59d4fcf08399dbfdf822d85ee597a05a8d9ece6d039df"
+}

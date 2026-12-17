@@ -1,0 +1,140 @@
+{
+  "dataset_sha256": "216f430de5f5f3f9414b30fbffe39c638240cf527450b71bd2e66536d83a12dd",
+  "evaluation": "offline text-only at fixed threshold 0.50; no reputation calls",
+  "metrics": {
+    "rows": 48,
+    "TN": 24,
+    "FP": 0,
+    "FN": 0,
+    "TP": 24,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0
+  },
+  "language": {
+    "en": {
+      "rows": 48,
+      "TN": 24,
+      "FP": 0,
+      "FN": 0,
+      "TP": 24,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0
+    }
+  },
+  "category": {
+    "account_login": {
+      "rows": 1,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0,
+      "TP": 1,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": null
+    },
+    "account_rewards": {
+      "rows": 1,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0,
+      "TP": 1,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": null
+    },
+    "contest_award": {
+      "rows": 1,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0,
+      "TP": 1,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": null
+    },
+    "donation_transfer": {
+      "rows": 1,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0,
+      "TP": 1,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": null
+    },
+    "holiday_award": {
+      "rows": 2,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0,
+      "TP": 2,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": null
+    },
+    "ordinary_message": {
+      "rows": 24,
+      "TN": 24,
+      "FP": 0,
+      "FN": 0,
+      "TP": 0,
+      "accuracy": 1.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0
+    },
+    "premium_rate_prize": {
+      "rows": 2,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0,
+      "TP": 2,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": null
+    },
+    "prize_callback": {
+      "rows": 12,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0,
+      "TP": 12,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": null
+    },
+    "wallet_kyc": {
+      "rows": 4,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0,
+      "TP": 4,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": null
+    }
+  }
+}

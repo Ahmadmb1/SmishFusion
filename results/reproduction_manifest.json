@@ -1,0 +1,56 @@
+{
+  "model": "IntentSVM original, six intent features",
+  "threshold": 0.5,
+  "python": "3.13.5",
+  "dependencies": {
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3"
+  },
+  "reference_sha256": "f7935be853146973dba59d4fcf08399dbfdf822d85ee597a05a8d9ece6d039df",
+  "model_sha256": "b36d10eecf1a92feecf3f7166350c1a2c45509938bbf0b4f71b215210d7fe122",
+  "fit_seconds": 35.711351176999415,
+  "pipeline_parameters": "Pipeline(steps=[('features',\n                 FeatureUnion(transformer_list=[('word',\n                                                 TfidfVectorizer(max_features=20000,\n                                                                 ngram_range=(1,\n                                                                              2),\n                                                                 preprocessor=<function norm>,\n                                                                 sublinear_tf=True)),\n                                                ('char',\n                                                 TfidfVectorizer(analyzer='char',\n                                                                 max_features=40000,\n                                                                 ngram_range=(2,\n                                                                              5),\n                                                                 preprocessor=<function norm>,\n                                                                 sublinear_tf=True)),\n                                                ('intent',\n                                                 IntentTransformer())])),\n                ('classifier',\n                 LinearSVC(class_weight='balanced', max_iter=10000,\n                           random_state=42))])",
+  "datasets": {
+    "train": {
+      "path": "Not distributed (private dataset)",
+      "sha256": "02ae27470dcb24ba0cd436cc1a9398158c704fcab5144ed8c9db68494626d764",
+      "rows": 84976,
+      "class_counts": {
+        "0": 46845,
+        "1": 38131
+      }
+    },
+    "test": {
+      "path": "Not distributed (private dataset)",
+      "sha256": "c341f11f5b65eb66b1ec6e59adde81e8a8a742fe4de75400698aef2a189f0993",
+      "rows": 4234,
+      "class_counts": {
+        "0": 2667,
+        "1": 1567
+      }
+    }
+  },
+  "same_label_normalized_training_repeats": 20,
+  "evaluations": {
+    "test": {
+      "rows": 4234,
+      "TN": 2637,
+      "FP": 30,
+      "FN": 21,
+      "TP": 1546,
+      "accuracy": 0.987954652810581,
+      "precision": 0.9809644670050761,
+      "recall": 0.9865985960433951,
+      "f1": 0.9837734648425072,
+      "fpr": 0.01124859392575928
+    }
+  },
+  "limitations": [
+    "Label audit is provisional; source/campaign grouping depends on supplied metadata.",
+    "Historical test is reused, not an independent holdout.",
+    "Text-only offline evaluation. Scores are not calibrated probabilities."
+  ]
+}

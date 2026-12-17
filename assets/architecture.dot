@@ -1,0 +1,21 @@
+digraph smishfusion {
+  graph [bgcolor="#ffffff", rankdir=TB, pad="0.38", nodesep="0.42", ranksep="0.44", dpi=144, fontname="DejaVu Sans", labelloc="t", label="SmishFusion  |  Evidence-first detection", fontsize=24, fontcolor="#142A43"];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=13, color="#D1DDE7", penwidth=1.1, fillcolor="#F1F5F9", fontcolor="#142A43", margin="0.18,0.12"];
+  edge [color="#698198", arrowsize=0.75, penwidth=1.6, fontname="DejaVu Sans", fontsize=10, fontcolor="#47627B"];
+  input [label="SMS text + optional sender",fillcolor="#142A43",fontcolor="#FFFFFF",color="#142A43"];
+  extract [label="Extraction\nText • URLs • structured fields",fillcolor="#E7F4F7",color="#4E9FAE"];
+  diag [label="Diagnostic analysis\nUnicode • language • identity\nDomain & URL structure"];
+  rep [label="Optional reputation\nGoogle Safe Browsing\nOpenPhish",fillcolor="#E7F4F7",color="#4E9FAE"];
+  clf [label="IntentSVM\nWord + char TF-IDF\n6 intent features",fillcolor="#E7F4F7",color="#4E9FAE"];
+  decision [label="Decision policy\nConfirmed malicious URL → override\nOtherwise score threshold 0.50",fillcolor="#142A43",fontcolor="#FFFFFF",color="#142A43"];
+  evidence [label="Classification + reason\nStructured evidence and review indicators",fillcolor="#DFF3ED",color="#439C81"];
+  input -> extract;
+  extract -> diag;
+  extract -> clf;
+  diag -> rep [label="routing context"];
+  rep -> decision [label="confirmed reputation"];
+  clf -> decision [label="score"];
+  diag -> evidence [style=dashed,label="diagnostics",constraint=false];
+  decision -> evidence;
+  {rank=same; diag; clf;}
+}
