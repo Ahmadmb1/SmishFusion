@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.key
+*.pem
+data/*.csv
+!data/smishfusion_public_test.csv
+results/*_predictions.csv
+engine/models/*.joblib
+!engine/models/intent_SVM.joblib
+runs/
+.pytest_cache/
