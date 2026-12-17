@@ -1,0 +1,9 @@
+Install: python -m pip install -r requirements.txt
+Offline: python SmishFusion.py
+Tests: python -m unittest discover -s tests -v
+Licensed test evaluation: python benchmarks/evaluate.py
+Demo: python examples/demo.py
+Train with authorized data: python train_intent_svm.py --train data/my_train.csv --out runs/experiment
+Candidate inference: python SmishFusion.py --model runs/experiment/intent_SVM.joblib
+Online (authorized URLs only): python SmishFusion.py --online
+See README.md, MODEL_CARD.md and SECURITY.md for scope and limitations.

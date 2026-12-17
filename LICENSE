@@ -1,0 +1,23 @@
+SmishFusion — Limited Evaluation Permission
+
+Copyright (c) 2026 Ahmed Almutairi. All rights reserved.
+
+Permission is granted to view and inspect the project and to download and
+run an unmodified copy solely for personal, non-commercial evaluation and
+testing.
+
+Except for the limited permission above, rights granted by applicable law,
+and rights granted by the terms of the hosting platform, no permission is
+granted to modify the project, create derivative works, redistribute the
+project, use it commercially, or incorporate its source code or trained
+model into other projects without prior written permission from Ahmed
+Almutairi.
+
+This notice applies to original SmishFusion code, model and materials to
+the extent of the owner's rights. Third-party datasets, libraries and
+other third-party materials retain their respective licenses. In
+particular, the evaluation dataset is subject to its separately
+documented CC BY 4.0 license; see data/README.md.
+
+The project is provided as-is, without warranty. It is intended for
+research and evaluation, not for unsupervised production enforcement.
