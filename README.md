@@ -6,6 +6,8 @@
 
 Independent cybersecurity research and engineering | Designed and developed by **Ahmed Almutairi**
 
+[![Tests](https://github.com/Ahmadmb1/SmishFusion/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Ahmadmb1/SmishFusion/actions/workflows/tests.yml)
+
 [Architecture](ARCHITECTURE.md) · [Model card](MODEL_CARD.md) · [Security](SECURITY.md) · [Evaluation data](data/README.md) · [Usage permissions](LICENSE)
 
 </div>
@@ -82,7 +84,7 @@ python -m unittest discover -s tests -v
 python benchmarks/evaluate.py
 ```
 
-There are 56 functional tests: 44 original model-integrated regression tests and 12 model-independent checks. All 56 passed offline with the included original model. GitHub Actions is configured to verify the presence of the reference model and run the full offline suite. The workflow has not yet run on GitHub.
+There are 56 functional tests: 44 original model-integrated regression tests and 12 model-independent checks. All 56 passed offline with the included original model. GitHub Actions is configured to verify the presence of the reference model and run the full offline suite. The GitHub Actions CI workflow completed successfully on the main branch. [View the workflow results](https://github.com/Ahmadmb1/SmishFusion/actions/workflows/tests.yml).
 
 The original trained model can be evaluated against a separately authorized historical test file:
 
